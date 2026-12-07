@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+</head>
+
+<body>
+
+    <header>
+        <!-- Search holder  -->
+        <div class="row" id="search">
+            <!-- Spacing -->
+            <div class="col-8"></div>
+            <!-- Search bar -->
+            <div class="col-4">
+                <form class="hstack gap-2" role="search">
+                    <input class="form-control" type="search" placeholder="Search" aria-label="Search" />
+                    <button class="btn-solid btn-icon theme-primary" type="submit">
+                        <svg class="bi" width="16" height="16">
+                            <use href="#search" />
+                        </svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+        <nav class="navbar md:navbar-expand " data-bs-theme="dark">
+            <div class="container-fluid">
+                <dialog class="drawer drawer-end" id="navbarDrawer" aria-labelledby="navbarDrawerLabel">
+                    <div class="drawer-body mb-2 md:mb-0">
+                        <ul class="nav navbar-nav me-auto">
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+                            </li>
+                            <!-- Attraction link -->
+                            <li class="nav-item">
+                                <button class="nav-link" type="button" data-bs-toggle="menu" aria-expanded="false">
+                                    Attractions
+                                </button>
+                                <div class="menu">
+                                    <a class="menu-item" href="/pages/volcano.html">Volcano</a>
+                                    <a class="menu-item" href="/pages/snorkeling.html">Snorkeling</a>
+                                    <a class="menu-item" href="/pages/fishing.html">Chartered Fishing</a>
+                                    <a class="menu-item" href="/pages/food.html">Local Cuisine</a>
+                                </div>
+                            </li>
+                            <!-- Transportation link -->
+                            <li class="nav-item ">
+                                <a class="nav-link" href="/pages/transportation.html">Transportation</a>
+                            </li>
+                            <!-- Lodging Link -->
+                            <li class="nav-item">
+                                <button class="nav-link" type="button" data-bs-toggle="menu" aria-expanded="false">
+                                    Lodging
+                                </button>
+                                <div class="menu">
+                                    <a class="menu-item" href="/pages/hotels.html">Hotels</a>
+                                    <a class="menu-item" href="/pages/b&b.html">Bed and Breakfast</a>
+                                </div>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="/pages/faq.html">FAQ</a>
+                            </li>
+                        </ul>
+
+                    </div>
+                </dialog>
+            </div>
+        </nav>
+    </header>
+    <!-- Page Content -->
+    <div class="row">
+        <!-- Gutter -->
+        <div class="col-2">
+
+        </div>
+        <!-- Main body -->
+        <div class="col-8 bg-muted-primary rounded m-5">
+            <!-- Title -->
+            <div class="row">
+                <div class="col text-center">
+                    <h1>The Volcano</h1>
+                </div>
+            </div>
+            <!-- Intro paragraph -->
+            <div class="row">
+                <div class="col p-3">
+                    <p>
+                        Experience the raw natural power of the island up close with a guided tour of its small active
+                        volcano. Winding through lush rainforest trails and rugged volcanic terrain, knowledgeable local
+                        guides lead visitors to scenic overlooks where you can observe steaming vents, hardened lava
+                        fields, and panoramic views of the surrounding coast. Designed to be safe and accessible for
+                        adventurous travelers, this unforgettable excursion offers a rare glimpse into the dramatic
+                        geological forces that shaped the island.
+                    </p>
+                </div>
+            </div>
+        </div>
+        <!-- Gutter -->
+        <div class="col-2">
+
+        </div>
+    </div>
+    <footer class="row navbar fixed-bottom g-0" data-bs-theme="dark">
+
+        <div class="col-10">
+        </div>
+        <div class="col-2 ">
+            ©Country of Taniti
+        </div>
+    </footer>
+    <script type="module" src="/src/main.js"></script>
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+"
+        crossorigin="anonymous"></script>
+    </div>
+</body>
+
+</html>

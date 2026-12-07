@@ -1,0 +1,13 @@
+/* div{
+  border: 1px solid black;
+} */
+ html,body,.full{
+    height: 100%
+}
+body{
+  background-color:rgb(129, 185, 234);
+}
+#search{
+  height: 15vh; 
+  background-image: url("assets/background.png");
+}
